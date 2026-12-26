@@ -1,13 +1,4 @@
-def main() -> None:
-    size = int(input("Enter the size: "))
+n = int(input("Enter number of rows: "))
 
-    if size <= 0:
-        print("Size must be a positive integer.")
-        return
-
-    for row in range(size, 0, -1):
-        print("*" * row)
-
-
-if __name__ == "__main__":
-    main()
+for row in range(n, 0, -1):
+    print("*" * row)
